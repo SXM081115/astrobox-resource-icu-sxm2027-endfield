@@ -192,7 +192,7 @@
     "forceUpdate": {
       "version": "1.0.3",
       "strategy": "prompt",
-      "reason": "优化资源读取、存档保存与立绘加载的稳定性"
+      "reason": "【紧急】修复第一次下发数据是因为手环端数据为空触发数据异常保护导致拒绝接收插件端数据的问题"
     },
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
