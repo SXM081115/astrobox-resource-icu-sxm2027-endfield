@@ -38,10 +38,14 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.0.1",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.0.3",
+      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.3.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
         {
           "version": "1.0.1",
           "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
@@ -49,10 +53,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.0.1",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.0.3",
+      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.3.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
         {
           "version": "1.0.1",
           "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
@@ -60,10 +68,14 @@
       ]
     },
     "xmrw5": {
-      "version": "1.0.1",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.0.3",
+      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.3.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
         {
           "version": "1.0.1",
           "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
@@ -71,10 +83,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.0.1",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.0.3",
+      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.3.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
         {
           "version": "1.0.1",
           "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
@@ -82,10 +98,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.0.1",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.0.3",
+      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.3.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
         {
           "version": "1.0.1",
           "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
@@ -93,10 +113,14 @@
       ]
     },
     "xmws441": {
-      "version": "1.0.1",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.0.3",
+      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.3.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
         {
           "version": "1.0.1",
           "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
@@ -104,10 +128,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "1.0.1",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.0.3",
+      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.3.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
         {
           "version": "1.0.1",
           "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
@@ -115,10 +143,14 @@
       ]
     },
     "xmws4": {
-      "version": "1.0.1",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.0.3",
+      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.3.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
         {
           "version": "1.0.1",
           "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
@@ -126,10 +158,14 @@
       ]
     },
     "xmws541": {
-      "version": "1.0.1",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.0.3",
+      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.3.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
         {
           "version": "1.0.1",
           "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
@@ -137,10 +173,14 @@
       ]
     },
     "xmws5": {
-      "version": "1.0.1",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.0.3",
+      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.3.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
         {
           "version": "1.0.1",
           "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
@@ -150,9 +190,9 @@
   },
   "ext": {
     "forceUpdate": {
-      "version": "1.0.1",
+      "version": "1.0.3",
       "strategy": "prompt",
-      "reason": "重大质量更新新增高清干员立绘\n修复立绘消失bug\n新增宏运刮刮乐\n修复调度中心期望\n更新配置器分享码功能"
+      "reason": "优化资源读取、存档保存与立绘加载的稳定性"
     },
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
