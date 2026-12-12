@@ -7,17 +7,17 @@
     "preview": [
       "media/coverend_last.png",
       "media/首页.webp",
-      "media/单次寻访.webp",
       "media/立绘.webp",
       "media/刮刮乐.webp",
-      "media/派遣终端.webp",
       "media/调度中心.webp",
+      "media/单次寻访.webp",
       "media/档案.webp",
-      "media/集成工业.webp",
-      "media/物流设施.webp",
       "media/图鉴.webp",
-      "media/物资调度.webp",
+      "media/物流设施.webp",
+      "media/集成工业.webp",
+      "media/打工.webp",
       "media/招募记录.webp",
+      "media/物资调度.webp",
       "media/关于.webp",
       "media/Unknown.png"
     ],
@@ -44,10 +44,14 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.0.4",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.4.rpk",
-      "versionCode": 6,
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
         {
           "version": "1.0.4",
           "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
@@ -63,10 +67,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.0.4",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.4.rpk",
-      "versionCode": 6,
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
         {
           "version": "1.0.4",
           "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
@@ -82,10 +90,14 @@
       ]
     },
     "xmrw5": {
-      "version": "1.0.4",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.4.rpk",
-      "versionCode": 6,
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
         {
           "version": "1.0.4",
           "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
@@ -101,10 +113,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.0.4",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.4.rpk",
-      "versionCode": 6,
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
         {
           "version": "1.0.4",
           "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
@@ -120,10 +136,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.0.4",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.4.rpk",
-      "versionCode": 6,
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
         {
           "version": "1.0.4",
           "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
@@ -139,10 +159,14 @@
       ]
     },
     "xmws441": {
-      "version": "1.0.4",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.4.rpk",
-      "versionCode": 6,
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
         {
           "version": "1.0.4",
           "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
@@ -158,10 +182,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "1.0.4",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.4.rpk",
-      "versionCode": 6,
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
         {
           "version": "1.0.4",
           "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
@@ -177,10 +205,14 @@
       ]
     },
     "xmws4": {
-      "version": "1.0.4",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.4.rpk",
-      "versionCode": 6,
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
         {
           "version": "1.0.4",
           "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
@@ -196,10 +228,14 @@
       ]
     },
     "xmws541": {
-      "version": "1.0.4",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.4.rpk",
-      "versionCode": 6,
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
         {
           "version": "1.0.4",
           "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
@@ -215,10 +251,14 @@
       ]
     },
     "xmws5": {
-      "version": "1.0.4",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.4.rpk",
-      "versionCode": 6,
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1.rpk",
+      "versionCode": 10,
       "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
         {
           "version": "1.0.4",
           "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
@@ -234,32 +274,127 @@
       ]
     },
     "xmb9": {
-      "version": "1.0.7",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.7.rpk",
-      "versionCode": 9
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1-xmb9.rpk",
+      "versionCode": 10,
+      "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
+        {
+          "version": "1.0.4",
+          "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
+        },
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
+        {
+          "version": "1.0.1",
+          "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
+        }
+      ]
     },
     "xmb10": {
-      "version": "1.0.7",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.7.rpk",
-      "versionCode": 9
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1-xmb9.rpk",
+      "versionCode": 10,
+      "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
+        {
+          "version": "1.0.4",
+          "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
+        },
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
+        {
+          "version": "1.0.1",
+          "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "1.0.7",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.7.rpk",
-      "versionCode": 9
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1-xmb9.rpk",
+      "versionCode": 10,
+      "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
+        {
+          "version": "1.0.4",
+          "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
+        },
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
+        {
+          "version": "1.0.1",
+          "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.0.7",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.7.rpk",
-      "versionCode": 9
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1-xmb9.rpk",
+      "versionCode": 10,
+      "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
+        {
+          "version": "1.0.4",
+          "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
+        },
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
+        {
+          "version": "1.0.1",
+          "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "1.0.7",
-      "file_name": "downloads/icu.sxm2027.endfield.release.1.0.7.rpk",
-      "versionCode": 9
+      "version": "2.0.1",
+      "file_name": "downloads/icu.sxm2027.endfield.release.2.0.1-xmb9.rpk",
+      "versionCode": 10,
+      "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "优化内存占用\n优化圆屏适配"
+        },
+        {
+          "version": "1.0.4",
+          "content": "新增\n1. 宏运刮刮乐：每日免费选签，最高获得6000嵌晶玉；昨日奖励不足2400，次日可多选一签。\n2. 跑道屏窄屏适配，重新调整首页、商店、仓库与档案布局。\n优化\n1. 跑道屏版招募记录扩至300条，再次进入显示最新一页。\n2. 优化窄屏文字换行、分页与刮刮乐操作布局。\n3. 更新资源图标与文案，完善资源体检及存档保护。\n修复\n1. 常规版档案职业栏改为文字面板，解决图标缺失时显示空白的问题。\n2. 修复跑道屏版存档瘦身时招募记录被过度裁减的问题。"
+        },
+        {
+          "version": "1.0.3",
+          "content": "高清立绘最高可放大至 400%'\n        修复调度奖励可重复领取、无限刷资源的问题\n        修复冷启动首次下发资源停在 0% 的问题\n        修复切换传输页面后回执丢失、重复分片写入的问题\n        配合新版配置器修复同名干员误取方舟资料与立绘的问题\n        优化资源读取、存档保存与立绘加载的稳定性"
+        },
+        {
+          "version": "1.0.1",
+          "content": "新增高清干员立绘\n修复立绘消失bug\n修复调度中心期望\n新增宏运刮刮乐\n更新配置器分享码功能"
+        }
+      ]
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "2.0.1",
+      "strategy": "prompt",
+      "reason": "[紧急]紧急修复跑道屏设备内存占用过高导致频繁卡退的问题"
+    },
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
       "recommended": [
