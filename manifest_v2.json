@@ -29,14 +29,14 @@
   },
   "links": [
     {
-      "title": "购买地址",
-      "url": "https://afdian.com/item/cc83a380e59911f1b71b52540025c377",
-      "icon": "download"
-    },
-    {
       "title": "QQ群",
       "url": "https://qm.qq.com/q/LJZE0eSnyU",
       "icon": "globe"
+    },
+    {
+      "title": "推荐资源:帝江号终端图标包",
+      "url": "https://abox.run/open?source=resv2&id=endfield&provider=OfficialV2",
+      "icon": "code"
     }
   ],
   "downloads": {
